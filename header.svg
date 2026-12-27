@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Edin, desarrollador backend y full-stack">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.n{fill:#12303a;stroke:#5cc8dc;stroke-width:2}
+.l{fill:#e8f6f8;font-size:20px;text-anchor:middle}
+.w{stroke:#2f5f6c;stroke-width:2;fill:none}
+</style>
+<rect width="1200" height="320" rx="18" fill="#0b1f26"/>
+<text x="64" y="158" font-size="92" font-weight="700" fill="#ffffff">Edin</text>
+<text x="66" y="208" font-size="26" fill="#5cc8dc">Backend / Full-Stack Developer</text>
+<text x="66" y="246" font-size="20" fill="#a9c4ca">NestJS · Go · React · PostgreSQL</text>
+<path class="w" d="M710 160H800M910 160C950 160 950 90 990 90M910 160C950 160 950 230 990 230"/>
+<circle r="6" fill="#ffc857"><animateMotion dur="2.6s" repeatCount="indefinite" path="M710 160H800"/></circle>
+<circle r="6" fill="#ffc857"><animateMotion dur="2.6s" begin="-0.8s" repeatCount="indefinite" path="M910 160C950 160 950 90 990 90"/></circle>
+<circle r="6" fill="#ffc857"><animateMotion dur="2.6s" begin="-1.7s" repeatCount="indefinite" path="M910 160C950 160 950 230 990 230"/></circle>
+<rect class="n" x="600" y="130" width="110" height="60" rx="10"/><text class="l" x="655" y="167">Web</text>
+<rect class="n" x="800" y="130" width="110" height="60" rx="10"/><text class="l" x="855" y="167">API</text>
+<rect class="n" x="990" y="60" width="150" height="60" rx="10"/><text class="l" x="1065" y="97">Postgres</text>
+<rect class="n" x="990" y="200" width="150" height="60" rx="10"/><text class="l" x="1065" y="237">BigQuery</text>
+</svg>
